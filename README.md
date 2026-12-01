@@ -1,5 +1,10 @@
 # LLM-Generated Misinformation Detection
 
+<a href="https://faizarashid-ai.github.io/llm-misinformation-detection/"><img src="assets/page_preview.png" alt="Preview of the interactive project page. Click to open it." width="100%"></a>
+
+**[Open the interactive project page](https://faizarashid-ai.github.io/llm-misinformation-detection/)** with the 3D results chart and a step-by-step view of how it works.
+
+
 Two experiments on detecting misinformation and fake news: retrieval-augmented claim verification on FEVER, and ASR-MRAG, a hybrid fake news detector that combines a classical classifier with FAISS-based evidence retrieval.
 
 ## Contents
