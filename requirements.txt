@@ -1,0 +1,10 @@
+datasets
+transformers
+torch
+sentence-transformers
+faiss-cpu
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
